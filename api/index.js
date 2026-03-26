@@ -10,7 +10,7 @@ const URL_OFERTA_BLACK = "https://link-da-sua-oferta-aqui.com";
 const PATH_PAGINA_WHITE = path.join(__dirname, "..", "public", "white.html"); 
 
 // COLOQUE O LINK DA SUA PÁGINA SEGURA (WHITE) PERSONALIZADA ABAIXO (OPCIONAL):
-const URL_PAGINA_WHITE_PERSONALIZADA = ""; // Ex: "https://seusite.com/pagina-segura.html" 
+const URL_PAGINA_WHITE_PERSONALIZADA = ""; // Ex: "https://www.mercadolivre.com.br/l/afiliados-home?forceInApp=true&matt_tool=64838818&matt_word=MLB_ML_AFF_G_AO_AFFILIATES_X_SEARCH_ALLB_TXS_LEADS_BRANDED_Branded_SEARCH-V1&utm_source=google&utm_medium=search&utm_campaign=MLB_ML_AFF_G_AO_AFFILIATES_X_SEARCH_ALLB_TXS_LEADS_BRANDED_Branded_SEARCH-V1&utm_term=pms-word:MLB_ML_AFF_G_AO_AFFILIATES_X_SEARCH_ALLB_TXS_LEADS_BRANDED_Branded_SEARCH-V1&utm_id=pms-tool:64838818&origin=pom-google-link-ad&matt_source=google&matt_campaign_id=20424763610&matt_ad_group_id=153620227082&matt_match_type=p&matt_network=g&matt_device=c&matt_creative=731810261184&matt_keyword=afiliado%20mercado%20livre&matt_ad_position=&matt_ad_type=&matt_merchant_id=&matt_product_id=&matt_product_partition_id=&matt_target_id=kwd-742756109993&cq_src=google_ads&cq_cmp=20424763610&cq_net=g&cq_plt=gp&cq_med=&gad_source=1&gad_campaignid=20424763610&gbraid=0AAAAAp8Jkhr_0gRi6ajWvoI_5Dy2Igvtq&gclid=CjwKCAjwspPOBhB9EiwATFbi5HxCqUhN1fN6khzmz3sdjUDaQ0w0SOYm-VexDpEqT07UE3U7-Aeh9RoCCVUQAvD_BwE" 
 
 // --- FUNÇÕES DE VALIDAÇÃO ---
 
